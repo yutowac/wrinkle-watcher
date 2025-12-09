@@ -79,38 +79,10 @@ MediaPipe Face Landmarker の **"with blendshapes"** モデルをダウンロー
 
 ### 起動方法
 
-#### 方法1: スクリプトを使用（推奨）
-
-**PowerShell:**
-```powershell
-.\.venv\Scripts\Activate.ps1
-.\run.ps1
-```
-
-**コマンドプロンプト:**
-```cmd
-.venv\Scripts\activate.bat
-run.bat
-```
-
-#### 方法2: 直接実行
-
 仮想環境を有効化した状態で：
 
 ```bash
 python wrinkle_watcher.py
-```
-
-#### 方法3: バックグラウンド実行（コンソール非表示）
-
-```cmd
-run_silent.bat
-```
-
-または：
-
-```bash
-pythonw wrinkle_watcher.py
 ```
 
 ### 仮想環境の無効化
